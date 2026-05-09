@@ -15,10 +15,11 @@ export default function ComparePage() {
 
       <div className="flex gap-4 mb-8">
         <select
+          value={first.id}
           onChange={(e) =>
             setFirst(
               colleges.find(
-                (c) => c.id == Number(e.target.value)
+                (c) => c.id === Number(e.target.value)
               )!
             )
           }
@@ -32,10 +33,11 @@ export default function ComparePage() {
         </select>
 
         <select
+          value={second.id}
           onChange={(e) =>
             setSecond(
               colleges.find(
-                (c) => c.id == Number(e.target.value)
+                (c) => c.id === Number(e.target.value)
               )!
             )
           }
